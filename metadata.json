@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Kora plus",
+  "description": "تطبيق كرة بلس لمتابعة نتائج مباريات كرة القدم المباشرة والتحليلات ودراسة شاملة للتقنيات البرمجية وهياكل قواعد البيانات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
